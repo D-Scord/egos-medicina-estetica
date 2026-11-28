@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egos | Medicina Estética</title>
+    <meta name="description" content="Egos Medicina Estética: tratamientos faciales y corporales con enfoque médico, personalizados para realzar tu belleza natural. Agenda tu valoración.">
+    <meta name="theme-color" content="#9cc4b9">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Egos | Medicina Estética">
+    <meta property="og:description" content="Tratamientos faciales y corporales con enfoque médico. Agenda tu valoración.">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- tipografías: Cormorant Garamond (títulos) + Jost (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- swiper css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+</head>
+
+<body>
+
+    <!-- header -->
+    <header class="header">
+        <a href="#home" class="logo" aria-label="Egos Medicina Estética, ir al inicio">
+            <strong>Egos</strong>
+            <small>Medicina Estética</small>
+        </a>
+
+        <nav class="navbar" aria-label="Principal">
+            <a href="#home" class="active">Inicio</a>
+            <a href="#about">Nosotros</a>
+            <a href="#services">Tratamientos</a>
+            <a href="#results">Resultados</a>
+            <a href="#team">Equipo</a>
+            <a href="#booking" class="nav-pill">Agendar cita</a>
+        </nav>
+
+        <button class="icon-btn" id="darkMode-icon" type="button" aria-label="Cambiar entre tema claro y oscuro"><i class='bx bx-moon'></i></button>
+        <button class="icon-btn" id="menu-icon" type="button" aria-label="Abrir menú" aria-expanded="false"><i class='bx bx-menu'></i></button>
+    </header>
+
+    <!-- inicio -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <span class="eyebrow">Medicina estética</span>
+            <h1>Realza tu <em>belleza</em> natural</h1>
+            <p>Tratamientos faciales y corporales con enfoque médico, pensados para ti y para lo que quieres lograr.</p>
+
+            <div class="hero-actions">
+                <a href="#booking" class="btn">Agenda tu valoración</a>
+                <a href="#" class="btn btn-outline" data-wa target="_blank" rel="noopener"><i class='bx bxl-whatsapp'></i> WhatsApp</a>
+            </div>
+
+            <div class="social-media">
+                <!-- cambia los # por los enlaces reales de tus redes -->
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="TikTok"><i class='bx bxl-tiktok'></i></a>
+                <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+
+        <!-- ruedas de tratamientos -->
+        <div class="profession-container" aria-hidden="true">
+            <!-- Aro fijo compartido por las dos ruedas -->
+            <div class="circle"></div>
+
+            <!-- Rueda A: opciones 1 a 4 (visible al inicio) -->
+            <div class="profession-box wheel-a">
+                <div class="profession" style="--i:0">
+                    <div class="profession-label"><i class='bx bx-face'></i><h3>Limpieza facial</h3></div>
+                </div>
+                <div class="profession" style="--i:1">
+                    <div class="profession-label"><i class='bx bx-leaf'></i><h3>Peeling</h3></div>
+                </div>
+                <div class="profession" style="--i:2">
+                    <div class="profession-label"><i class='bx bx-plus-medical'></i><h3>Toxina botulínica</h3></div>
+                </div>
+                <div class="profession" style="--i:3">
+                    <div class="profession-label"><i class='bx bx-droplet'></i><h3>Ácido hialurónico</h3></div>
+                </div>
+            </div>
+
+            <!-- Rueda B: opciones 5 a 8 (invisible hasta que la rueda A llega a la opción 4) -->
+            <div class="profession-box wheel-b">
+                <div class="profession" style="--i:0">
+                    <div class="profession-label"><i class='bx bx-star'></i><h3>Bioestimuladores</h3></div>
+                </div>
+                <div class="profession" style="--i:1">
+                    <div class="profession-label"><i class='bx bx-heart'></i><h3>Mesoterapia</h3></div>
+                </div>
+                <div class="profession" style="--i:2">
+                    <div class="profession-label"><i class='bx bx-sun'></i><h3>Depilación láser</h3></div>
+                </div>
+                <div class="profession" style="--i:3">
+                    <div class="profession-label"><i class='bx bx-spa'></i><h3>Corporales</h3></div>
+                </div>
+            </div>
+
+            <div class="overlay"></div>
+        </div>
+
+        <div class="home-img">
+            <img src="images/home.png" alt="">
+        </div>
+    </section>
+
+    <!-- nosotros -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="images/about.png" alt="Equipo de Egos Medicina Estética" loading="lazy">
+            </div>
+
+            <div class="about-content">
+                <span class="eyebrow">Sobre nosotros</span>
+                <h2 class="heading">Cuidamos tu piel con <em>criterio médico</em></h2>
+                <p>En Egos unimos la ciencia de la medicina estética con una atención cercana. Cada plan nace de una valoración personalizada, con el objetivo de realzar tu belleza natural de forma segura y respetuosa.</p>
+
+                <ul class="feature-list">
+                    <li class="feature"><i class='bx bx-user-check'></i> Valoración médica personalizada</li>
+                    <li class="feature"><i class='bx bx-heart'></i> Planes a tu medida</li>
+                    <li class="feature"><i class='bx bx-shield-quarter'></i> Seguridad y confianza</li>
+                    <li class="feature"><i class='bx bx-calendar-check'></i> Seguimiento después de tu sesión</li>
+                </ul>
+
+                <a href="#booking" class="btn">Agenda tu valoración</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- tratamientos: una sola fila; al hacer scroll vertical la fila se recorre de lado -->
+    <section class="services tint" id="services">
+        <div class="services-pin">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Tratamientos</span>
+                    <h2 class="heading">Lo que podemos <em>hacer por ti</em></h2>
+                    <p class="lead">Elige un tratamiento para reservar tu cita. En la valoración el médico define el plan más adecuado para ti.</p>
+                </div>
+
+                <!-- categorías: edita data-cat en cada tarjeta (facial, inyectable, corporal) -->
+                <div class="filter-bar" role="group" aria-label="Filtrar tratamientos por categoría">
+                    <button type="button" class="chip active" data-filter="todos" aria-pressed="true">Todos</button>
+                    <button type="button" class="chip" data-filter="facial" aria-pressed="false">Faciales</button>
+                    <button type="button" class="chip" data-filter="inyectable" aria-pressed="false">Inyectables</button>
+                    <button type="button" class="chip" data-filter="corporal" aria-pressed="false">Corporales</button>
+                    <span class="filter-status" aria-live="polite">8 tratamientos</span>
+                </div>
+            </div>
+
+            <div class="hscroll-viewport" id="servicesViewport">
+                <div class="services-container hscroll-track" id="servicesTrack">
+                    <article class="services-box" data-cat="facial">
+                        <span class="icon"><i class='bx bx-face'></i></span>
+                        <h3>Limpieza facial</h3>
+                        <p>Limpieza profunda que renueva y prepara tu piel.</p>
+                        <a href="#booking" class="link-arrow" data-service="Limpieza facial">Reservar</a>
+                    </article>
+                    <article class="services-box" data-cat="facial">
+                        <span class="icon"><i class='bx bx-leaf'></i></span>
+                        <h3>Peeling químico</h3>
+                        <p>Renovación de la superficie de la piel bajo indicación médica.</p>
+                        <a href="#booking" class="link-arrow" data-service="Peeling químico">Reservar</a>
+                    </article>
+                    <article class="services-box" data-cat="facial inyectable">
+                        <span class="icon"><i class='bx bx-plus-medical'></i></span>
+                        <h3>Toxina botulínica</h3>
+                        <p>Suaviza las líneas de expresión manteniendo tu naturalidad.</p>
+                        <a href="#booking" class="link-arrow" data-service="Toxina botulínica">Reservar</a>
+                    </article>
+                    <article class="services-box" data-cat="facial inyectable">
+                        <span class="icon"><i class='bx bx-droplet'></i></span>
+                        <h3>Ácido hialurónico</h3>
+                        <p>Hidratación y armonización de los volúmenes del rostro.</p>
+                        <a href="#booking" class="link-arrow" data-service="Ácido hialurónico">Reservar</a>
+                    </article>
+                    <article class="services-box" data-cat="facial inyectable">
+                        <span class="icon"><i class='bx bx-star'></i></span>
+                        <h3>Bioestimuladores</h3>
+                        <p>Estimulan la producción de colágeno de tu propia piel.</p>
+                        <a href="#booking" class="link-arrow" data-service="Bioestimuladores">Reservar</a>
+                    </article>
+                    <article class="services-box" data-cat="facial inyectable">
+                        <span class="icon"><i class='bx bx-heart'></i></span>
+                        <h3>Mesoterapia</h3>
+                        <p>Aporte de activos a la piel para revitalizarla.</p>
+                        <a href="#booking" class="link-arrow" data-service="Mesoterapia">Reservar</a>
+                    </article>
+                    <article class="services-box" data-cat="corporal">
+                        <span class="icon"><i class='bx bx-sun'></i></span>
+                        <h3>Depilación láser</h3>
+                        <p>Reducción progresiva del vello con tecnología láser.</p>
+                        <a href="#booking" class="link-arrow" data-service="Depilación láser">Reservar</a>
+                    </article>
+                    <article class="services-box" data-cat="corporal">
+                        <span class="icon"><i class='bx bx-spa'></i></span>
+                        <h3>Tratamientos corporales</h3>
+                        <p>Programas para el cuidado y la firmeza de tu cuerpo.</p>
+                        <a href="#booking" class="link-arrow" data-service="Tratamientos corporales">Reservar</a>
+                    </article>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="hscroll-meta">
+                    <div class="hscroll-progress" aria-hidden="true"><span></span></div>
+                    <p class="scroll-hint"><span class="hint-pinned">Sigue bajando para recorrerlos →</span><span class="hint-swipe">Desliza para ver más →</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- resultados -->
+    <section class="results" id="results">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Resultados</span>
+                <h2 class="heading">Antes y <em>después</em></h2>
+                <p class="lead">Desliza para comparar. Cada piel responde distinto, por eso los resultados varían de una persona a otra.</p>
+            </div>
+
+            <!--
+                Para usar fotos reales (solo con consentimiento escrito del paciente), agrega en cada capa:
+                style="--img:url('images/antes-1.jpg')"  y  style="--img:url('images/despues-1.jpg')"
+                Mientras no haya fotos se muestran fondos de color de ejemplo.
+            -->
+            <div class="ba-grid">
+                <figure class="ba-card">
+                    <div class="ba">
+                        <div class="ba-layer ba-before"></div>
+                        <div class="ba-layer ba-after"></div>
+                        <span class="ba-tag l">Antes</span>
+                        <span class="ba-tag r">Después</span>
+                        <div class="ba-handle"></div>
+                        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después, caso 1">
+                    </div>
+                    <figcaption class="ba-caption"><h3>Limpieza facial</h3><small>Resultados individuales</small></figcaption>
+                </figure>
+
+                <figure class="ba-card">
+                    <div class="ba">
+                        <div class="ba-layer ba-before"></div>
+                        <div class="ba-layer ba-after"></div>
+                        <span class="ba-tag l">Antes</span>
+                        <span class="ba-tag r">Después</span>
+                        <div class="ba-handle"></div>
+                        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después, caso 2">
+                    </div>
+                    <figcaption class="ba-caption"><h3>Ácido hialurónico</h3><small>Resultados individuales</small></figcaption>
+                </figure>
+
+                <figure class="ba-card">
+                    <div class="ba">
+                        <div class="ba-layer ba-before"></div>
+                        <div class="ba-layer ba-after"></div>
+                        <span class="ba-tag l">Antes</span>
+                        <span class="ba-tag r">Después</span>
+                        <div class="ba-handle"></div>
+                        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después, caso 3">
+                    </div>
+                    <figcaption class="ba-caption"><h3>Peeling químico</h3><small>Resultados individuales</small></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- equipo -->
+    <section class="team tint" id="team">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Equipo médico</span>
+                <h2 class="heading">Profesionales a <em>tu servicio</em></h2>
+                <p class="lead">Conoce a quienes te acompañarán en cada etapa de tu tratamiento.</p>
+            </div>
+
+            <!-- foto opcional: style="--img:url('images/equipo-1.jpg')" en cada .avatar -->
+            <div class="team-grid">
+                <article class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Dra. Nombre Apellido</h3>
+                    <p class="role">Médico estético</p>
+                    <small>Universidad · Registro profesional</small>
+                </article>
+                <article class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Dr. Nombre Apellido</h3>
+                    <p class="role">Especialidad</p>
+                    <small>Universidad · Registro profesional</small>
+                </article>
+                <article class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Lic. Nombre Apellido</h3>
+                    <p class="role">Cosmetología / Enfermería</p>
+                    <small>Formación · Certificaciones</small>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonios -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Testimonios</span>
+                <h2 class="heading">Lo que dicen <em>nuestros pacientes</em></h2>
+            </div>
+
+            <div class="testimonial-wrapper">
+                <div class="testimonial-box swiper mySwiper">
+                    <div class="testimonial-content swiper-wrapper">
+                        <!-- Reemplaza cada testimonio por uno real y con autorización del paciente -->
+                        <div class="testimonial-slide swiper-slide">
+                            <div class="avatar"><i class='bx bx-user'></i></div>
+                            <p class="quote">“Aquí irá el testimonio real de un paciente.”</p>
+                            <h3>Nombre del paciente</h3>
+                            <small>Tratamiento realizado</small>
+                        </div>
+                        <div class="testimonial-slide swiper-slide">
+                            <div class="avatar"><i class='bx bx-user'></i></div>
+                            <p class="quote">“Aquí irá el testimonio real de un paciente.”</p>
+                            <h3>Nombre del paciente</h3>
+                            <small>Tratamiento realizado</small>
+                        </div>
+                        <div class="testimonial-slide swiper-slide">
+                            <div class="avatar"><i class='bx bx-user'></i></div>
+                            <p class="quote">“Aquí irá el testimonio real de un paciente.”</p>
+                            <h3>Nombre del paciente</h3>
+                            <small>Tratamiento realizado</small>
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- experiencia: pasos del proceso; también se recorre de lado al hacer scroll (edita los textos a tu práctica real) -->
+    <section class="process" id="process">
+        <div class="process-pin">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Tu experiencia</span>
+                    <h2 class="heading">Así te <em>acompañamos</em></h2>
+                    <p class="lead">Desde tu primera consulta hasta el seguimiento, cada paso está pensado para que te sientas con total confianza.</p>
+                </div>
+            </div>
+
+            <div class="hscroll-viewport">
+                <ol class="hscroll-track steps">
+                    <li class="step">
+                        <span class="step-node">01</span>
+                        <h3>Valoración</h3>
+                        <p>Conversamos contigo y evaluamos tu piel y tus objetivos con calma.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-node">02</span>
+                        <h3>Plan personalizado</h3>
+                        <p>El médico te propone los tratamientos más adecuados y te explica cada paso.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-node">03</span>
+                        <h3>Tu tratamiento</h3>
+                        <p>Realizamos el procedimiento en el consultorio, con indicaciones claras antes y después.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-node">04</span>
+                        <h3>Cuidados en casa</h3>
+                        <p>Recibes recomendaciones sencillas para cuidar y mantener tu resultado.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-node">05</span>
+                        <h3>Seguimiento</h3>
+                        <p>Revisamos tu evolución y ajustamos el plan si hace falta.</p>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="container">
+                <div class="hscroll-meta">
+                    <div class="hscroll-progress" aria-hidden="true"><span></span></div>
+                    <p class="scroll-hint"><span class="hint-pinned">Sigue bajando para recorrer los pasos →</span><span class="hint-swipe">Desliza para ver más →</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- preguntas frecuentes -->
+    <section class="faq tint" id="faq">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Preguntas frecuentes</span>
+                <h2 class="heading">Resolvemos <em>tus dudas</em></h2>
+            </div>
+
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>¿Necesito una valoración antes de mi tratamiento?</summary>
+                    <p>Sí. En la primera consulta el médico evalúa tu piel y tus objetivos, y te recomienda el plan más adecuado para ti.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Los procedimientos duelen?</summary>
+                    <p>Depende del tratamiento y de cada persona. Cuando corresponde se emplean técnicas para reducir la molestia, y en la valoración te explicamos qué esperar.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Cuánto dura la recuperación?</summary>
+                    <p>Varía según el procedimiento. Antes y después de tu sesión recibirás indicaciones claras de cuidado.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Cuándo voy a ver los resultados?</summary>
+                    <p>Algunos efectos se notan de inmediato y otros son progresivos. Los resultados varían de una persona a otra.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Cómo agendo mi cita?</summary>
+                    <p>Elige tratamiento, fecha y horario en el formulario de esta página. Se abrirá WhatsApp con tu solicitud lista y te confirmamos tu cita.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Puedo reprogramar mi cita?</summary>
+                    <p>Sí. Avísanos con anticipación por WhatsApp y buscamos un nuevo horario para ti.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- agendamiento -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Citas</span>
+                <h2 class="heading">Agenda tu <em>cita</em></h2>
+            </div>
+
+            <div class="booking-wrapper">
+                <aside class="booking-info">
+                    <h3>Horarios y ubicación</h3>
+                    <ul>
+                        <li><i class='bx bx-time-five'></i> <span>Lunes a viernes: 9:00 – 18:00</span></li>
+                        <li><i class='bx bx-time-five'></i> <span>Sábados: 9:00 – 12:00</span></li>
+                        <li><i class='bx bx-map'></i> <span data-address>Dirección del consultorio</span></li>
+                        <li><i class='bx bxl-whatsapp'></i> <span>Confirmamos tu cita por WhatsApp</span></li>
+                    </ul>
+                    <p>Elige el tratamiento, la fecha y el horario que prefieras. Al enviar, se abrirá WhatsApp con tu solicitud lista para que la mandes al consultorio.</p>
+                    <a href="#" class="btn" data-maps target="_blank" rel="noopener"><i class='bx bx-map'></i> Cómo llegar</a>
+                </aside>
+
+                <form class="booking-form" id="bookingForm" novalidate>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="b-name">Nombre completo</label>
+                            <input type="text" id="b-name" placeholder="Tu nombre" autocomplete="name">
+                        </div>
+                        <div class="field">
+                            <label for="b-phone">Teléfono / WhatsApp</label>
+                            <input type="tel" id="b-phone" placeholder="Ej. 70000000" autocomplete="tel">
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="b-service">Tratamiento</label>
+                            <select id="b-service">
+                                <option value="">Selecciona uno</option>
+                                <option value="Valoración inicial">Valoración inicial</option>
+                                <option value="Limpieza facial">Limpieza facial</option>
+                                <option value="Peeling químico">Peeling químico</option>
+                                <option value="Toxina botulínica">Toxina botulínica</option>
+                                <option value="Ácido hialurónico">Ácido hialurónico</option>
+                                <option value="Bioestimuladores">Bioestimuladores</option>
+                                <option value="Mesoterapia">Mesoterapia</option>
+                                <option value="Depilación láser">Depilación láser</option>
+                                <option value="Tratamientos corporales">Tratamientos corporales</option>
+                                <option value="Otro / no estoy seguro/a">Otro / no estoy seguro/a</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="b-date">Fecha</label>
+                            <input type="date" id="b-date">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <span class="field-label">Horario</span>
+                        <div class="slot-grid" id="slotGrid"></div>
+                        <input type="hidden" id="b-time">
+                    </div>
+
+                    <div class="field">
+                        <label for="b-notes">Comentarios (opcional)</label>
+                        <textarea id="b-notes" rows="3" placeholder="Cuéntanos qué te gustaría mejorar o si tienes alguna consulta"></textarea>
+                    </div>
+
+                    <p class="booking-msg" id="bookingMsg" role="status" aria-live="polite"></p>
+
+                    <button type="submit" class="btn"><i class='bx bxl-whatsapp'></i> Solicitar cita</button>
+                </form>
+
+                <!-- mapa: se muestra solo cuando configuras una dirección real en window.EGOS -->
+                <div class="map-embed" id="mapEmbed" hidden></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <a href="#home" class="footer-logo" aria-label="Egos Medicina Estética">
+                <img src="images/logo-claro.png" alt="Egos Medicina Estética">
+            </a>
+
+            <div class="social-media">
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="TikTok"><i class='bx bxl-tiktok'></i></a>
+                <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                <a href="#" data-wa target="_blank" rel="noopener" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Egos Medicina Estética. Todos los derechos reservados.</p>
+            <div class="footer-iconTop">
+                <a href="#home" aria-label="Volver arriba"><i class='bx bx-up-arrow-alt'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- botón flotante de WhatsApp -->
+    <a href="#" class="wa-float" data-wa target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+
+    <!-- barra fija de acciones (solo celular) -->
+    <nav class="mobile-cta" id="mobileCta" aria-label="Acciones rápidas">
+        <a href="#booking" class="btn">Agendar cita</a>
+        <a href="#" class="btn btn-outline" data-wa target="_blank" rel="noopener"><i class='bx bxl-whatsapp'></i> WhatsApp</a>
+    </nav>
+
+    <!-- CONFIGURACIÓN ÚNICA: edita aquí tus datos -->
+    <script>
+        window.EGOS = {
+            whatsapp: '59170000000',                  // con código de país, sin "+" ni espacios (Bolivia = 591)
+            clinicName: 'Egos Medicina Estética',
+            address: 'Dirección del consultorio, Ciudad',
+            hours: ['Mo-Fr 09:00-18:00', 'Sa 09:00-12:00'],   // para Google (mismo horario que booking.js)
+            url: ''                                           // dirección web completa cuando publiques el sitio
+        };
+    </script>
+
+    <!-- scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <!-- custom js -->
+    <script src="js/script.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+
+</html>

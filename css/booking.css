@@ -1,0 +1,193 @@
+/*========== AGENDAMIENTO DE CITAS ==========*/
+.booking-wrapper {
+    max-width: 104rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+/* tarjeta informativa (verde salvia del logo) */
+.booking-info {
+    background: var(--info-bg);
+    color: var(--info-text);
+    border-radius: 2.4rem;
+    padding: 3.6rem 3rem;
+}
+
+.booking-info h3 {
+    font-size: 3.2rem;
+    margin-bottom: 2rem;
+}
+
+.booking-info ul {
+    list-style: none;
+}
+
+.booking-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 1.6rem;
+    margin-bottom: 1.4rem;
+}
+
+.booking-info li i {
+    flex: none;
+    font-size: 2.4rem;
+    line-height: 1.3;
+}
+
+.booking-info p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin: 2rem 0 2.4rem;
+}
+
+.booking-info .btn {
+    background: var(--info-text);
+    border-color: var(--info-text);
+    color: var(--info-bg);
+}
+
+.booking-info .btn:hover {
+    opacity: .88;
+}
+
+/* formulario */
+.booking-form {
+    background: var(--surface);
+    border: .1rem solid var(--line);
+    border-radius: 2.4rem;
+    padding: 3.6rem 3rem;
+    box-shadow: 0 .8rem 2.4rem var(--shadow-color);
+}
+
+.booking-form .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.booking-form .field {
+    margin-bottom: 1.8rem;
+}
+
+.booking-form label,
+.booking-form .field-label {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: .6rem;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 1.3rem 1.5rem;
+    font-size: 1.5rem;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border: .1rem solid var(--line);
+    border-radius: 1.2rem;
+    transition: border-color .3s ease, box-shadow .3s ease;
+}
+
+.booking-form textarea {
+    resize: none;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    outline: none;
+    border-color: var(--sage);
+    box-shadow: 0 0 0 .3rem rgba(156, 196, 185, .45);
+}
+
+.dark-mode .booking-form input,
+.dark-mode .booking-form select {
+    color-scheme: dark;
+}
+
+/* horarios */
+.slot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+    gap: 1rem;
+}
+
+.slot-btn {
+    padding: 1rem .5rem;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border: .1rem solid var(--line);
+    border-radius: 99rem;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.slot-btn:hover:not(:disabled) {
+    border-color: var(--main-color);
+}
+
+.slot-btn.selected {
+    background: var(--main-color);
+    border-color: var(--main-color);
+    color: var(--on-main);
+}
+
+.slot-btn:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+.slot-hint {
+    grid-column: 1 / -1;
+    font-size: 1.4rem;
+    color: var(--muted);
+}
+
+/* mensajes */
+.booking-msg {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    min-height: 2rem;
+}
+
+.booking-msg.error {
+    color: var(--error);
+}
+
+.booking-msg.success {
+    color: var(--success);
+}
+
+.booking-form .btn {
+    width: 100%;
+    cursor: pointer;
+}
+
+/*BREAKPOINTS*/
+@media (max-width: 991px) {
+    .booking-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    .booking-form .field-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .booking-form,
+    .booking-info {
+        padding: 3rem 2rem;
+    }
+}
